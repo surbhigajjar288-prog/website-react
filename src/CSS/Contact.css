@@ -1,0 +1,36 @@
+.form-label{
+    color:black;
+    font-style: normal;
+    font-size: 10px;
+    
+  
+   
+}
+.form-control
+{
+border-color: black;
+border-width: 2px;
+width: 400px;
+height: 20px;
+align-content: center;
+}
+.form-label{
+    text-align: center;
+    border: 50px;
+    border-color: black;
+    
+}
+.button{
+    background-color: yellowgreen;
+    padding: 10px 18px;
+    border-radius: 6px;
+
+}
+.button:hover{
+    background-color:blueviolet;
+
+}
+.cheackbox{
+    color: black;
+    
+}
